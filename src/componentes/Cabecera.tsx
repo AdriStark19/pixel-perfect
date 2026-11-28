@@ -12,21 +12,21 @@ export default function Cabecera() {
   const [abierto, setAbierto] = useState(false)
 
   return (
-    <header className="sticky top-0 z-50 border-b border-grafito/10 bg-niebla/90 backdrop-blur dark:border-plata/10 dark:bg-carbono/90">
+    <header className="sticky top-0 z-50 border-b border-white/15 bg-alpine">
       <nav
         aria-label="Principal"
         className="relative mx-auto flex max-w-6xl items-center justify-between px-4 py-3 md:px-8"
       >
         <a
           href="#inicio"
-          className="text-lg font-bold tracking-widest text-grafito uppercase dark:text-plata"
+          className="rounded-sm border-2 border-bwt px-3 py-1 text-lg font-bold tracking-widest text-white uppercase shadow-sm shadow-bwt/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-bwt/60"
         >
-          A110 <span className="text-alpine dark:text-alpine-claro">GTS</span>
+          A110 GTS
         </a>
 
         <button
           type="button"
-          className="rounded-md p-2 text-grafito md:hidden dark:text-plata"
+          className="rounded-md p-2 text-white md:hidden"
           aria-expanded={abierto}
           aria-controls="menu-principal"
           aria-label={abierto ? 'Cerrar menú' : 'Abrir menú'}
@@ -51,14 +51,14 @@ export default function Cabecera() {
 
         <ul
           id="menu-principal"
-          className={`${abierto ? 'flex' : 'hidden'} absolute inset-x-0 top-full flex-col gap-1 border-b border-grafito/10 bg-niebla px-4 pb-4 md:static md:flex md:flex-row md:gap-8 md:border-0 md:bg-transparent md:p-0 dark:border-plata/10 dark:bg-carbono md:dark:bg-transparent`}
+          className={`${abierto ? 'flex' : 'hidden'} absolute inset-x-0 top-full flex-col gap-2 border-b border-white/15 bg-alpine px-4 pb-4 md:static md:flex md:flex-row md:gap-3 md:border-0 md:p-0`}
         >
           {enlaces.map((enlace) => (
             <li key={enlace.href}>
               <a
                 href={enlace.href}
                 onClick={() => setAbierto(false)}
-                className="block py-2 text-sm font-medium tracking-wide text-grafito/80 transition-colors hover:text-alpine md:py-0 dark:text-plata/80 dark:hover:text-alpine-claro"
+                className="block rounded-sm border-2 border-bwt px-4 py-2 text-sm font-medium tracking-wide text-white shadow-sm shadow-bwt/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-bwt/60 md:py-1.5"
               >
                 {enlace.texto}
               </a>

@@ -1,75 +1,15 @@
-# React + TypeScript + Vite
+# PIXEL PERFECT
+  M5 · Pixel Perfect
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Uso de IA
 
-Currently, two official plugins are available:
+-He utilizado Claude opus 5.5 para hacer todo el proyecto pero por partes, primero le he pedido la cabecera y la he revisado pidiendo ajustes sobre su base.
+-Diseño del carrousel de imágenes. 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+## Autopsia
+  -Tras ver el primer diseño de la cabecera le he dicho que no me gusta y le he especificado más lo que quiero, ajustando los colores de fondo y texto.
+  - No me ha gustado el estilo orginal de las pestañas de la barra y le he pedido un cambio a una estética más "botonera".
+  - Orden de las imágenes que me sugiere la IA dejaban una de las fotos principales muy atrás en el carrousel, le pedí una prioridad diferente a mí gusto.
+  - Primer diseño del carrousel rechazado porque las imágenes eran demasiado grandes y web demasiado dominada por el color secundario.
+  - Eliminación del texto con el nombre de la marca en el nombre del coche porque justo al lado hay un logo con nombre.
+  - Layout principal reformado porque generaba algo de scroll y generaba un espacio de color secundario muy grande.

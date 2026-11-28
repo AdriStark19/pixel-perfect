@@ -1,0 +1,89 @@
+import { useState, type ReactNode } from 'react'
+
+type Foto = { src: string; alt: string }
+
+type Props = { fotos: Foto[]; pie?: ReactNode }
+
+export default function Carrusel({ fotos, pie }: Props) {
+  const [actual, setActual] = useState(0)
+  const total = fotos.length
+
+  const anterior = () => setActual((i) => (i - 1 + total) % total)
+  const siguiente = () => setActual((i) => (i + 1) % total)
+
+  return (
+    <div aria-roledescription="carrusel" aria-label="Fotos del Alpine A110 GTS" className="w-full">
+      <div className="overflow-hidden rounded-sm shadow-lg shadow-alpine/30">
+        <div
+          className="flex transition-transform duration-500 ease-out motion-reduce:transition-none"
+          style={{ transform: `translateX(-${actual * 100}%)` }}
+        >
+          {fotos.map((foto, i) => (
+            <div
+              key={foto.src}
+              role="group"
+              aria-roledescription="diapositiva"
+              aria-label={`${i + 1} de ${total}`}
+              aria-hidden={i !== actual}
+              className="w-full shrink-0"
+            >
+              <img
+                src={foto.src}
+                alt={foto.alt}
+                loading={i === 0 ? 'eager' : 'lazy'}
+                className="aspect-[5/2] w-full object-cover"
+              />
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div className="mt-3 grid grid-cols-[auto_1fr_auto] items-center gap-3">
+        <button
+          type="button"
+          onClick={anterior}
+          aria-label="Foto anterior"
+          className="grid size-10 place-items-center rounded-sm bg-alpine text-white shadow-sm shadow-alpine/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-alpine/50"
+        >
+          <svg className="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+            <path d="M15 5l-7 7 7 7" />
+          </svg>
+        </button>
+
+        <div className="flex flex-col items-center gap-1">
+          {pie}
+
+          <div className="flex items-center gap-2">
+            {fotos.map((foto, i) => (
+              <button
+                key={foto.src}
+                type="button"
+                onClick={() => setActual(i)}
+                aria-label={`Ir a la foto ${i + 1}`}
+                aria-current={i === actual}
+                className="py-2"
+              >
+                <span
+                  className={`block h-1.5 rounded-xs transition-all duration-300 ${
+                    i === actual ? 'w-10 bg-alpine' : 'w-6 bg-alpine/35'
+                  }`}
+                />
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <button
+          type="button"
+          onClick={siguiente}
+          aria-label="Foto siguiente"
+          className="grid size-10 place-items-center rounded-sm bg-alpine text-white shadow-sm shadow-alpine/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-alpine/50"
+        >
+          <svg className="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+            <path d="M9 5l7 7-7 7" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  )
+}
