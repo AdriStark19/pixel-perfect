@@ -12,10 +12,10 @@ export default function Carrusel({ fotos, pie }: Props) {
   const siguiente = () => setActual((i) => (i + 1) % total)
 
   return (
-    <div aria-roledescription="carrusel" aria-label="Fotos del Alpine A110 GTS" className="w-full">
-      <div className="overflow-hidden rounded-sm shadow-lg shadow-alpine/30">
+    <div aria-roledescription="carrusel" aria-label="Fotos del Alpine A110 GTS" className="flex w-full flex-col 2xl:min-h-0 2xl:flex-1">
+      <div className="overflow-hidden rounded-sm shadow-lg shadow-alpine/30 2xl:min-h-0 2xl:flex-1">
         <div
-          className="flex transition-transform duration-500 ease-out motion-reduce:transition-none"
+          className="flex transition-transform duration-500 ease-out motion-reduce:transition-none 2xl:h-full"
           style={{ transform: `translateX(-${actual * 100}%)` }}
         >
           {fotos.map((foto, i) => (
@@ -25,13 +25,13 @@ export default function Carrusel({ fotos, pie }: Props) {
               aria-roledescription="diapositiva"
               aria-label={`${i + 1} de ${total}`}
               aria-hidden={i !== actual}
-              className="w-full shrink-0"
+              className="w-full shrink-0 2xl:h-full"
             >
               <img
                 src={foto.src}
                 alt={foto.alt}
                 loading={i === 0 ? 'eager' : 'lazy'}
-                className="aspect-[5/2] w-full object-cover"
+                className="aspect-[5/2] w-full object-cover 2xl:aspect-auto 2xl:h-full"
               />
             </div>
           ))}

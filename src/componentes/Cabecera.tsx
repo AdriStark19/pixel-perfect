@@ -1,12 +1,5 @@
 import { useState } from 'react'
-
-const enlaces = [
-  { href: '#especificaciones', texto: 'Especificaciones' },
-  { href: '#versiones', texto: 'Versiones' },
-  { href: '#galeria', texto: 'Galería' },
-  { href: '#manual', texto: 'Manual' },
-  { href: '#contacto', texto: 'Contacto' },
-]
+import { enlaces } from '../datos/enlaces'
 
 export default function Cabecera() {
   const [abierto, setAbierto] = useState(false)

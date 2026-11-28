@@ -19,13 +19,17 @@ const fotos = [
   { src: perfil, alt: 'Alpine A110 GTS azul de perfil' },
 ]
 
+// En 2xl las cards laterales no cuentan para la altura de las filas:
+// la marca la tarjeta del carrusel y ellas se ajustan a su fila.
+const lateral = '2xl:h-0 2xl:min-h-full'
+
 export default function Hero() {
   return (
     <section
       id="inicio"
-      className="grid grid-cols-2 gap-4 px-4 pb-6 md:grid-cols-3 md:px-8 2xl:grid-cols-[1fr_56rem_1fr] 2xl:grid-rows-3 2xl:gap-6"
+      className="grid grid-cols-2 gap-4 px-4 pb-6 md:grid-cols-3 md:px-8 2xl:h-full 2xl:grid-cols-[1fr_56rem_1fr] 2xl:grid-rows-3 2xl:pb-4"
     >
-      <div className="col-span-full mx-auto w-full max-w-4xl rounded-b-sm border-2 border-t-0 border-alpine bg-bwt p-3 shadow-lg shadow-alpine/40 md:p-4 2xl:col-span-1 2xl:col-start-2 2xl:row-span-3 2xl:row-start-1">
+      <div className="col-span-full mx-auto w-full max-w-4xl rounded-b-sm border-2 border-t-0 border-alpine bg-bwt p-3 shadow-lg shadow-alpine/40 md:p-4 2xl:flex 2xl:min-h-0 2xl:flex-col 2xl:col-span-1 2xl:col-start-2 2xl:row-span-3 2xl:row-start-1">
         <Carrusel
           fotos={fotos}
           pie={
@@ -45,13 +49,13 @@ export default function Hero() {
         />
       </div>
 
-      <DatosPrincipales className="2xl:col-start-1 2xl:row-start-1 2xl:mt-6" />
-      <MiniCard src={llantas} alt="Llanta de aleación oscura con pinza de freno azul" titulo="Llantas GT Race" className="2xl:col-start-1 2xl:row-start-2" />
-      <MiniCard src={escape} alt="Doble salida de escape bajo el difusor" titulo="Escape" className="2xl:col-start-1 2xl:row-start-3" />
+      <DatosPrincipales className={`2xl:col-start-1 2xl:row-start-1 ${lateral}`} />
+      <MiniCard src={llantas} alt="Llanta de aleación oscura con pinza de freno azul" titulo="Llantas GT Race" className={`2xl:col-start-1 2xl:row-start-2 ${lateral}`} />
+      <MiniCard src={escape} alt="Doble salida de escape Akrapovič bajo el difusor" titulo="Escape Akrapovič" className={`2xl:col-start-1 2xl:row-start-3 ${lateral}`} />
 
-      <MiniCard src={interior} alt="Salpicadero y volante vistos desde el asiento trasero" titulo="Interior" className="2xl:col-start-3 2xl:row-start-1 2xl:mt-6" />
-      <MiniCard src={asientos} alt="Asientos baquet en azul y negro" titulo="Asientos Sabelt" className="2xl:col-start-3 2xl:row-start-2" />
-      <MiniCard src={volante} alt="Volante con el logo de Alpine y botón Sport" titulo="Volante" className="2xl:col-start-3 2xl:row-start-3" />
+      <MiniCard src={interior} alt="Salpicadero y volante vistos desde el asiento trasero" titulo="Interior" className={`2xl:col-start-3 2xl:row-start-1 ${lateral}`} />
+      <MiniCard src={asientos} alt="Asientos baquet Sabelt en azul y negro" titulo="Asientos Sabelt" className={`2xl:col-start-3 2xl:row-start-2 ${lateral}`} />
+      <MiniCard src={volante} alt="Volante con el logo de Alpine y botón Sport" titulo="Volante" className={`2xl:col-start-3 2xl:row-start-3 ${lateral}`} />
     </section>
   )
 }

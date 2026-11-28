@@ -3,8 +3,9 @@
 
 ## Uso de IA
 
--He utilizado Claude opus 5.5 para hacer todo el proyecto pero por partes, primero le he pedido la cabecera y la he revisado pidiendo ajustes sobre su base.
--Diseño del carrousel de imágenes. 
+- He utilizado Claude opus 5.5 para hacer todo el proyecto pero por partes, primero le he pedido la cabecera y la he revisado pidiendo ajustes sobre su base.
+- Diseño del carrousel de imágenes. 
+- Estructura principal con el carrousel y las cards a un lado.
 
 ## Autopsia
   -Tras ver el primer diseño de la cabecera le he dicho que no me gusta y le he especificado más lo que quiero, ajustando los colores de fondo y texto.
@@ -12,4 +13,4 @@
   - Orden de las imágenes que me sugiere la IA dejaban una de las fotos principales muy atrás en el carrousel, le pedí una prioridad diferente a mí gusto.
   - Primer diseño del carrousel rechazado porque las imágenes eran demasiado grandes y web demasiado dominada por el color secundario.
   - Eliminación del texto con el nombre de la marca en el nombre del coche porque justo al lado hay un logo con nombre.
-  - Layout principal reformado porque generaba algo de scroll y generaba un espacio de color secundario muy grande.
+  - Layout principal reformado porque generaba algo de scroll y generaba un espacio de color secundario muy grande. Le he pedido que lo repita con instrucciones cada vez más detalladas hasta que he conseguido lo que quería.
