@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from 'react'
+import { useState, type CSSProperties, type ReactNode } from 'react'
 
 type Foto = { src: string; alt: string }
 
@@ -14,27 +14,32 @@ export default function Carrusel({ fotos, pie }: Props) {
   return (
     <div aria-roledescription="carrusel" aria-label="Fotos del Alpine A110 GTS" className="flex w-full flex-col 2xl:min-h-0 2xl:flex-1">
       <div className="overflow-hidden rounded-sm shadow-lg shadow-alpine/30 2xl:min-h-0 2xl:flex-1">
+        {/* Al cargar, barrido de la última foto a la primera (va aparte del translateX del carrusel) */}
         <div
-          className="flex transition-transform duration-500 ease-out motion-reduce:transition-none 2xl:h-full"
-          style={{ transform: `translateX(-${actual * 100}%)` }}
+          className="motion-safe:animate-barrido 2xl:h-full"
+          style={{ '--inicio-barrido': `-${(total - 1) * 100}%` } as CSSProperties}
         >
-          {fotos.map((foto, i) => (
-            <div
-              key={foto.src}
-              role="group"
-              aria-roledescription="diapositiva"
-              aria-label={`${i + 1} de ${total}`}
-              aria-hidden={i !== actual}
-              className="w-full shrink-0 2xl:h-full"
-            >
-              <img
-                src={foto.src}
-                alt={foto.alt}
-                loading={i === 0 ? 'eager' : 'lazy'}
-                className="aspect-[5/2] w-full object-cover 2xl:aspect-auto 2xl:h-full"
-              />
-            </div>
-          ))}
+          <div
+            className="flex transition-transform duration-500 ease-out motion-reduce:transition-none 2xl:h-full"
+            style={{ transform: `translateX(-${actual * 100}%)` }}
+          >
+            {fotos.map((foto, i) => (
+              <div
+                key={foto.src}
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label={`${i + 1} de ${total}`}
+                aria-hidden={i !== actual}
+                className="w-full shrink-0 2xl:h-full"
+              >
+                <img
+                  src={foto.src}
+                  alt={foto.alt}
+                  className="aspect-[5/2] w-full object-cover 2xl:aspect-auto 2xl:h-full"
+                />
+              </div>
+            ))}
+          </div>
         </div>
       </div>
 

@@ -1,4 +1,4 @@
-# PIXEL PERFECT
+# ALPINE A110 GTS
   M5 · Pixel Perfect · Tailwind · Vite · React
 
 ## Como probarlo
@@ -19,6 +19,7 @@ npm run dev
 - Diseño del carrousel de imágenes. 
 - Estructura principal con el carrousel y las cards a un lado.
 - Generación del pie de página.
+- Animación del bonus, claude me mostró ejemplos de animaciones y le pedí su implementación
 
 ## Autopsia
   -Tras ver el primer diseño de la cabecera le he dicho que no me gusta y le he especificado más lo que quiero, ajustando los colores de fondo y texto.
@@ -27,3 +28,5 @@ npm run dev
   - Primer diseño del carrousel rechazado porque las imágenes eran demasiado grandes y web demasiado dominada por el color secundario.
   - Eliminación del texto con el nombre de la marca en el nombre del coche porque justo al lado hay un logo con nombre.
   - Layout principal reformado porque generaba algo de scroll y generaba un espacio de color secundario muy grande. Le he pedido que lo repita con instrucciones cada vez más detalladas hasta que he conseguido lo que quería.
+  - Añadir una animación del carrousel a la animación de aparación de cards y carrousel que la IA propuso en un primer momento con objetivo de dar un visionado rápido del contenido al usuario.
+  - He rechazado la duración de barrido de la IA por ser demasiado rápida.
