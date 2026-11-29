@@ -29,7 +29,7 @@ export default function Hero() {
       id="inicio"
       className="grid grid-cols-2 gap-4 px-4 pb-6 md:grid-cols-3 md:px-8 2xl:h-full 2xl:grid-cols-[1fr_56rem_1fr] 2xl:grid-rows-3 2xl:pb-4"
     >
-      <div className="col-span-full mx-auto w-full max-w-4xl rounded-b-sm border-2 border-t-0 border-alpine bg-bwt p-3 shadow-lg shadow-alpine/40 md:p-4 2xl:flex 2xl:min-h-0 2xl:flex-col 2xl:col-span-1 2xl:col-start-2 2xl:row-span-3 2xl:row-start-1">
+      <div className="col-span-full mx-auto w-full max-w-4xl rounded-b-sm border-2 border-t-0 border-alpine bg-bwt dark:border-alpine-oscuro dark:bg-bwt-oscuro p-3 shadow-lg shadow-alpine/40 md:p-4 2xl:flex 2xl:min-h-0 2xl:flex-col 2xl:col-span-1 2xl:col-start-2 2xl:row-span-3 2xl:row-start-1">
         <Carrusel
           fotos={fotos}
           pie={
@@ -37,11 +37,11 @@ export default function Hero() {
               <div
                 role="img"
                 aria-label="Logotipo de Alpine"
-                className="aspect-[1200/573] w-20 bg-alpine mask-contain mask-center mask-no-repeat md:w-24"
+                className="aspect-[1200/573] w-20 bg-alpine mask-contain dark:bg-alpine-oscuro mask-center mask-no-repeat md:w-24"
                 style={{ maskImage: `url(${logo})` }}
               />
 
-              <h1 className="text-center text-xl font-bold tracking-widest text-alpine uppercase md:text-2xl">
+              <h1 className="text-center text-xl font-bold tracking-widest text-alpine uppercase md:text-2xl dark:text-alpine-oscuro">
                 <span className="sr-only">Alpine </span>A110 GTS
               </h1>
             </div>
@@ -50,12 +50,12 @@ export default function Hero() {
       </div>
 
       <DatosPrincipales className={`2xl:col-start-1 2xl:row-start-1 ${lateral}`} />
-      <MiniCard src={llantas} alt="Llanta de aleación oscura con pinza de freno azul" titulo="Llantas GT Race" className={`2xl:col-start-1 2xl:row-start-2 ${lateral}`} />
-      <MiniCard src={escape} alt="Doble salida de escape Akrapovič bajo el difusor" titulo="Escape Akrapovič" className={`2xl:col-start-1 2xl:row-start-3 ${lateral}`} />
+      <MiniCard id="llantas" src={llantas} alt="Llanta de aleación oscura con pinza de freno azul" titulo="Llantas GT Race" className={`2xl:col-start-1 2xl:row-start-2 ${lateral}`} />
+      <MiniCard id="escape" src={escape} alt="Doble salida de escape Akrapovič bajo el difusor" titulo="Escape Akrapovič" className={`2xl:col-start-1 2xl:row-start-3 ${lateral}`} />
 
-      <MiniCard src={interior} alt="Salpicadero y volante vistos desde el asiento trasero" titulo="Interior" className={`2xl:col-start-3 2xl:row-start-1 ${lateral}`} />
-      <MiniCard src={asientos} alt="Asientos baquet Sabelt en azul y negro" titulo="Asientos Sabelt" className={`2xl:col-start-3 2xl:row-start-2 ${lateral}`} />
-      <MiniCard src={volante} alt="Volante con el logo de Alpine y botón Sport" titulo="Volante" className={`2xl:col-start-3 2xl:row-start-3 ${lateral}`} />
+      <MiniCard id="interior" src={interior} alt="Salpicadero y volante vistos desde el asiento trasero" titulo="Interior" className={`2xl:col-start-3 2xl:row-start-1 ${lateral}`} />
+      <MiniCard id="asientos" src={asientos} alt="Asientos baquet Sabelt en azul y negro" titulo="Asientos Sabelt" className={`2xl:col-start-3 2xl:row-start-2 ${lateral}`} />
+      <MiniCard id="volante" src={volante} alt="Volante con el logo de Alpine y botón Sport" titulo="Volante" className={`2xl:col-start-3 2xl:row-start-3 ${lateral}`} />
     </section>
   )
 }

@@ -1,7 +1,8 @@
 export const enlaces = [
-  { href: '#especificaciones', texto: 'Especificaciones' },
-  { href: '#versiones', texto: 'Versiones' },
-  { href: '#galeria', texto: 'Galería' },
-  { href: '#manual', texto: 'Manual' },
-  { href: '#contacto', texto: 'Contacto' },
+  { href: '#datos-principales', texto: 'Datos principales' },
+  { href: '#llantas', texto: 'Llantas GT Race' },
+  { href: '#escape', texto: 'Escape Akrapovič' },
+  { href: '#interior', texto: 'Interior' },
+  { href: '#asientos', texto: 'Asientos Sabelt' },
+  { href: '#volante', texto: 'Volante' },
 ]

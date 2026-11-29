@@ -43,7 +43,7 @@ export default function Carrusel({ fotos, pie }: Props) {
           type="button"
           onClick={anterior}
           aria-label="Foto anterior"
-          className="grid size-10 place-items-center rounded-sm bg-alpine text-white shadow-sm shadow-alpine/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-alpine/50"
+          className="grid size-10 place-items-center rounded-sm bg-alpine text-white shadow-sm shadow-alpine/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-alpine/50 dark:bg-alpine-oscuro dark:text-plata"
         >
           <svg className="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
             <path d="M15 5l-7 7 7 7" />
@@ -65,7 +65,7 @@ export default function Carrusel({ fotos, pie }: Props) {
               >
                 <span
                   className={`block h-1.5 rounded-xs transition-all duration-300 ${
-                    i === actual ? 'w-10 bg-alpine' : 'w-6 bg-alpine/35'
+                    i === actual ? 'w-10 bg-alpine dark:bg-alpine-oscuro' : 'w-6 bg-alpine/35 dark:bg-alpine-oscuro/35'
                   }`}
                 />
               </button>
@@ -77,7 +77,7 @@ export default function Carrusel({ fotos, pie }: Props) {
           type="button"
           onClick={siguiente}
           aria-label="Foto siguiente"
-          className="grid size-10 place-items-center rounded-sm bg-alpine text-white shadow-sm shadow-alpine/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-alpine/50"
+          className="grid size-10 place-items-center rounded-sm bg-alpine text-white shadow-sm shadow-alpine/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-alpine/50 dark:bg-alpine-oscuro dark:text-plata"
         >
           <svg className="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
             <path d="M9 5l7 7-7 7" />

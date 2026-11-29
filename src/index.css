@@ -1,19 +1,20 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --color-alpine: #0055a4;
-  --color-alpine-claro: #6f9cf0;
+  --color-alpine-oscuro: #00305d;
   --color-bwt: #ff7fbf;
+  --color-bwt-oscuro: #d0558f;
   --color-celeste: #12a6da;
   --color-celeste-oscuro: #087aaf;
-  --color-niebla: #f4f5f7;
-  --color-carbono: #0c0e12;
   --color-grafito: #16181d;
   --color-plata: #d4d8df;
 }
 
 @layer base {
   body {
-    @apply bg-celeste text-grafito dark:bg-celeste-oscuro dark:text-white;
+    @apply bg-celeste text-grafito dark:bg-celeste-oscuro dark:text-plata;
   }
 }

@@ -1,5 +1,17 @@
 # PIXEL PERFECT
-  M5 · Pixel Perfect
+  M5 · Pixel Perfect · Tailwind · Vite · React
+
+## Como probarlo
+
+```bash
+npm install
+npm run dev
+```
+**En la página:**
+- El botón del sol/luna de la navbar cambia entre modo claro y oscuro. La primera vez se usa el tema del sistema y luego se recuerda tu elección.
+- Los botones de la navbar llevan a cada card y la resaltan.
+- Las flechas y los indicadores bajo la foto cambian la imagen del carrusel.
+- En pantallas de 1536px o más, todo entra en una sola pantalla. En pantallas más pequeñas las cards pasan debajo del carrusel y el menú se abre con el botón de hamburguesa.
 
 ## Uso de IA
 
