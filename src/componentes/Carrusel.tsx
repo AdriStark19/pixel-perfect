@@ -12,15 +12,15 @@ export default function Carrusel({ fotos, pie }: Props) {
   const siguiente = () => setActual((i) => (i + 1) % total)
 
   return (
-    <div aria-roledescription="carrusel" aria-label="Fotos del Alpine A110 GTS" className="flex w-full flex-col 2xl:min-h-0 2xl:flex-1">
-      <div className="overflow-hidden rounded-sm shadow-lg shadow-alpine/30 2xl:min-h-0 2xl:flex-1">
+    <div aria-roledescription="carrusel" aria-label="Fotos del Alpine A110 GTS" className="flex w-full flex-col xl:min-h-0 xl:flex-1">
+      <div className="overflow-hidden rounded-pieza shadow-lg shadow-alpine/30 xl:min-h-0 xl:flex-1">
         {/* Al cargar, barrido de la última foto a la primera (va aparte del translateX del carrusel) */}
         <div
-          className="motion-safe:animate-barrido 2xl:h-full"
+          className="motion-safe:animate-barrido xl:h-full"
           style={{ '--inicio-barrido': `-${(total - 1) * 100}%` } as CSSProperties}
         >
           <div
-            className="flex transition-transform duration-500 ease-out motion-reduce:transition-none 2xl:h-full"
+            className="flex transition-transform duration-500 ease-out motion-reduce:transition-none xl:h-full"
             style={{ transform: `translateX(-${actual * 100}%)` }}
           >
             {fotos.map((foto, i) => (
@@ -30,12 +30,12 @@ export default function Carrusel({ fotos, pie }: Props) {
                 aria-roledescription="diapositiva"
                 aria-label={`${i + 1} de ${total}`}
                 aria-hidden={i !== actual}
-                className="w-full shrink-0 2xl:h-full"
+                className="w-full shrink-0 xl:h-full"
               >
                 <img
                   src={foto.src}
                   alt={foto.alt}
-                  className="aspect-[5/2] w-full object-cover 2xl:aspect-auto 2xl:h-full"
+                  className="aspect-[5/2] w-full object-cover xl:aspect-auto xl:h-full"
                 />
               </div>
             ))}
@@ -48,7 +48,7 @@ export default function Carrusel({ fotos, pie }: Props) {
           type="button"
           onClick={anterior}
           aria-label="Foto anterior"
-          className="grid size-10 place-items-center rounded-sm bg-alpine text-white shadow-sm shadow-alpine/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-alpine/50 dark:bg-alpine-oscuro dark:text-plata"
+          className="boton-solido"
         >
           <svg className="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
             <path d="M15 5l-7 7 7 7" />
@@ -82,7 +82,7 @@ export default function Carrusel({ fotos, pie }: Props) {
           type="button"
           onClick={siguiente}
           aria-label="Foto siguiente"
-          className="grid size-10 place-items-center rounded-sm bg-alpine text-white shadow-sm shadow-alpine/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-alpine/50 dark:bg-alpine-oscuro dark:text-plata"
+          className="boton-solido"
         >
           <svg className="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
             <path d="M9 5l7 7-7 7" />

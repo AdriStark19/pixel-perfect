@@ -11,11 +11,11 @@ export default function DatosPrincipales({ className = '' }: Props) {
   return (
     <article
       id="datos-principales"
-      className={`flex scroll-mt-20 flex-col justify-center overflow-hidden rounded-sm border-2 border-bwt bg-alpine dark:border-bwt-oscuro dark:bg-alpine-oscuro p-3 text-white shadow-md shadow-alpine/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-bwt/60 target:shadow-xl target:shadow-bwt/70 dark:text-plata dark:hover:shadow-bwt-oscuro/60 dark:target:shadow-bwt-oscuro/70 ${className}`}
+      className={`tarjeta-lateral flex flex-col justify-center p-3 ${className}`}
     >
       <h2 className="text-sm font-bold tracking-wide uppercase">Datos principales</h2>
 
-      <dl className="mt-1 grid grid-cols-1 gap-x-4 gap-y-1 sm:grid-cols-2">
+      <dl className="mt-1 grid grid-cols-2 gap-x-4 gap-y-1">
         {datos.map((dato) => (
           <div key={dato.etiqueta}>
             <dt className="text-xs text-white/85 dark:text-plata/85">{dato.etiqueta}</dt>

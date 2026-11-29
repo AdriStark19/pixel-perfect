@@ -11,7 +11,18 @@ npm run dev
 - El botón del sol/luna de la navbar cambia entre modo claro y oscuro. La primera vez se usa el tema del sistema y luego se recuerda tu elección.
 - Los botones de la navbar llevan a cada card y la resaltan.
 - Las flechas y los indicadores bajo la foto cambian la imagen del carrusel.
-- En pantallas de 1536px o más, todo entra en una sola pantalla. En pantallas más pequeñas las cards pasan debajo del carrusel y el menú se abre con el botón de hamburguesa.
+- En pantallas de 1280px o más, todo entra en una sola pantalla. En pantallas más pequeñas las cards pasan debajo del carrusel, y por debajo de 1024px el menú se abre con el botón de hamburguesa.
+
+## Contraste
+
+Comprobado con la fórmula de contraste de WCAG 2.1 (mínimo 4,5:1 en texto normal y 3:1 en texto grande y bordes de controles).
+
+| Combinación | Claro | Oscuro |
+|---|---|---|
+| Texto sobre navbar, cards y footer | blanco / alpine · 7,41 | plata / alpine-oscuro · 9,29 |
+| Texto secundario (85 %) | blanco 85 % / alpine · 5,83 | plata 85 % / alpine-oscuro · 7,13 |
+| Título y logo sobre la tarjeta (texto grande) | alpine / bwt · 3,19 | alpine-oscuro / bwt-oscuro · 3,40 |
+| Bordes de botones y cards | bwt / alpine · 3,19 | bwt-oscuro / alpine-oscuro · 3,40 |
 
 ## Uso de IA
 

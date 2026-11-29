@@ -13,7 +13,7 @@ export default function Cabecera() {
       >
         <a
           href="#inicio"
-          className="rounded-sm border-2 border-bwt px-3 py-1 text-lg font-bold tracking-widest text-white uppercase shadow-sm shadow-bwt/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-bwt/60 dark:border-bwt-oscuro dark:text-plata dark:shadow-bwt-oscuro/30 dark:hover:shadow-bwt-oscuro/60"
+          className="boton-contorno px-3 py-1 text-lg font-bold tracking-marca uppercase"
         >
           A110 GTS
         </a>
@@ -53,7 +53,7 @@ export default function Cabecera() {
                 <a
                   href={enlace.href}
                   onClick={() => setAbierto(false)}
-                  className="block rounded-sm border-2 border-bwt px-4 py-2 text-sm font-medium tracking-wide text-white shadow-sm shadow-bwt/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-bwt/60 dark:border-bwt-oscuro dark:text-plata dark:shadow-bwt-oscuro/30 dark:hover:shadow-bwt-oscuro/60 lg:py-1.5"
+                  className="boton-contorno block px-4 py-2 text-sm font-medium tracking-wide lg:py-1.5"
                 >
                   {enlace.texto}
                 </a>

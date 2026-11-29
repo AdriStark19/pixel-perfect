@@ -21,7 +21,7 @@ export default function BotonTema() {
       type="button"
       onClick={cambiarTema}
       aria-label={oscuro ? 'Activar modo claro' : 'Activar modo oscuro'}
-      className="grid size-10 place-items-center rounded-sm border-2 border-bwt text-white shadow-sm shadow-bwt/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-bwt/60 dark:border-bwt-oscuro dark:text-plata dark:shadow-bwt-oscuro/30 dark:hover:shadow-bwt-oscuro/60"
+      className="boton-contorno grid size-10 place-items-center"
     >
       <svg
         className="size-5"
