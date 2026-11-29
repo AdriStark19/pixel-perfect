@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { enlaces } from '../datos/enlaces'
 import BotonTema from './BotonTema'
+import { enlaceReserva } from '../datos/contacto'
 
 export default function Cabecera() {
   const [abierto, setAbierto] = useState(false)
@@ -13,7 +14,7 @@ export default function Cabecera() {
       >
         <a
           href="#inicio"
-          className="boton-contorno px-3 py-1 text-lg font-bold tracking-marca uppercase"
+          className="boton-contorno px-3 py-1 font-marca text-lg tracking-marca uppercase"
         >
           A110 GTS
         </a>
@@ -60,6 +61,10 @@ export default function Cabecera() {
               </li>
             ))}
           </ul>
+
+          <a href={enlaceReserva} className="boton-cta-rosa hidden xl:inline-flex">
+            Reserva una prueba
+          </a>
 
           <BotonTema />
         </div>

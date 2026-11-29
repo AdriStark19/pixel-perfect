@@ -1,5 +1,7 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
+import '@fontsource/michroma'
+import '@fontsource-variable/saira'
 import './index.css'
 import App from './App.tsx'
 

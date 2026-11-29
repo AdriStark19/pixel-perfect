@@ -1,11 +1,12 @@
 import { enlaces } from '../datos/enlaces'
+import { correo } from '../datos/contacto'
 
 export default function PiePagina() {
   return (
     <footer id="contacto" className="border-t-2 border-bwt bg-alpine text-white dark:border-bwt-oscuro dark:bg-alpine-oscuro dark:text-plata">
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:grid-cols-2 md:grid-cols-3 md:px-8 xl:flex xl:items-center xl:justify-between xl:py-3">
         <div>
-          <p className="text-lg font-bold tracking-marca uppercase">A110 GTS</p>
+          <p className="font-marca text-lg tracking-marca uppercase">A110 GTS</p>
           <p className="mt-2 max-w-xs text-sm text-white/85 dark:text-plata/85 xl:hidden">
             Ligero, compacto y de motor central. Un deportivo pensado para disfrutar de cada curva.
           </p>
@@ -29,7 +30,7 @@ export default function PiePagina() {
           <address className="mt-3 flex flex-col gap-2 text-sm text-white/85 dark:text-plata/85 not-italic xl:mt-0 xl:flex-row xl:gap-6">
             <span>Calle Ejemplo 110, 28000 Madrid</span>
             <a href="tel:+34900000000" className="hover:text-white dark:hover:text-plata">+34 900 000 000</a>
-            <a href="mailto:contacto@a110gts.example" className="hover:text-white dark:hover:text-plata">contacto@a110gts.example</a>
+            <a href={`mailto:${correo}`} className="hover:text-white dark:hover:text-plata">{correo}</a>
             <span>Lunes a viernes, 9:00–19:00</span>
           </address>
         </div>

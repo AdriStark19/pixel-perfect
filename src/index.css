@@ -12,9 +12,13 @@
   --color-grafito: #16181d;
   --color-plata: #d4d8df;
 
-  /* Forma, tipografía y espaciado */
+  /* Tipografía: Michroma para la marca (la libre más parecida a la de Alpine) y Saira para el resto */
+  --font-sans: 'Saira Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-marca: 'Michroma', ui-sans-serif, system-ui, sans-serif;
+  --tracking-marca: 0.05em;
+
+  /* Forma y espaciado */
   --radius-pieza: 0.25rem;
-  --tracking-marca: 0.1em;
   --spacing-cabecera: 5rem;
 
   /* Animaciones de entrada (bonus). --retraso y --inicio-barrido se fijan en cada elemento. */
@@ -49,6 +53,14 @@
 
 @utility boton-solido {
   @apply grid size-10 place-items-center rounded-pieza bg-alpine text-white shadow-sm shadow-alpine/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-alpine/50 dark:bg-alpine-oscuro dark:text-plata;
+}
+
+@utility boton-cta {
+  @apply inline-flex items-center rounded-pieza bg-alpine px-4 py-2 text-sm font-semibold tracking-wide text-white shadow-sm shadow-alpine/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-alpine/50 dark:bg-alpine-oscuro dark:text-plata;
+}
+
+@utility boton-cta-rosa {
+  @apply inline-flex items-center rounded-pieza bg-bwt px-4 py-1.5 text-sm font-semibold tracking-wide text-grafito shadow-sm shadow-bwt/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-bwt/60 dark:bg-bwt-oscuro dark:shadow-bwt-oscuro/30 dark:hover:shadow-bwt-oscuro/60;
 }
 
 @utility tarjeta-lateral {

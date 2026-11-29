@@ -1,6 +1,7 @@
 import Carrusel from './Carrusel'
 import MiniCard from './MiniCard'
 import DatosPrincipales from './DatosPrincipales'
+import { enlaceReserva } from '../datos/contacto'
 import delantera from '../assets/imagenes/delantera.jfif'
 import trasera from '../assets/imagenes/45grados.jfif'
 import top from '../assets/imagenes/top.jfif'
@@ -31,17 +32,29 @@ export default function Hero() {
         <Carrusel
           fotos={fotos}
           pie={
-            <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
-              <div
-                role="img"
-                aria-label="Logotipo de Alpine"
-                className="aspect-[1200/573] w-20 bg-alpine mask-contain dark:bg-alpine-oscuro mask-center mask-no-repeat md:w-24"
-                style={{ maskImage: `url(${logo})` }}
-              />
+            <div className="flex flex-col items-center gap-2">
+              <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+                <div
+                  role="img"
+                  aria-label="Logotipo de Alpine"
+                  className="aspect-[1200/573] w-20 bg-alpine mask-contain dark:bg-alpine-oscuro mask-center mask-no-repeat md:w-24"
+                  style={{ maskImage: `url(${logo})` }}
+                />
 
-              <h1 className="text-center text-xl font-bold tracking-marca text-alpine uppercase md:text-2xl dark:text-alpine-oscuro">
-                <span className="sr-only">Alpine </span>A110 GTS
-              </h1>
+                <h1 className="text-center font-marca text-xl tracking-marca text-alpine uppercase md:text-2xl dark:text-alpine-oscuro">
+                  <span className="sr-only">Alpine </span>A110 GTS
+                </h1>
+              </div>
+
+              <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
+                <p className="text-center text-sm text-grafito">
+                  <span className="font-semibold">El poder de la ligereza.</span> Elegancia y rendimiento con la
+                  eficiencia de un peso pluma.
+                </p>
+                <a href={enlaceReserva} className="boton-cta">
+                  Reserva una prueba
+                </a>
+              </div>
             </div>
           }
         />

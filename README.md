@@ -5,6 +5,7 @@
 
 ```bash
 npm install
+npm i @fontsource/michroma @fontsource-variable/saira
 npm run dev
 ```
 **En la página:**
