@@ -1,8 +1,8 @@
 export const enlaces = [
-  { href: '#datos-principales', texto: 'Datos principales' },
-  { href: '#llantas', texto: 'Llantas GT Race' },
-  { href: '#escape', texto: 'Escape Akrapovič' },
+  { href: '#datos-principales', texto: 'Datos' },
+  { href: '#llantas', texto: 'Llantas' },
+  { href: '#escape', texto: 'Escape' },
   { href: '#interior', texto: 'Interior' },
-  { href: '#asientos', texto: 'Asientos Sabelt' },
+  { href: '#asientos', texto: 'Asientos' },
   { href: '#volante', texto: 'Volante' },
 ]
