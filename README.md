@@ -6,6 +6,7 @@
 - He utilizado Claude opus 5.5 para hacer todo el proyecto pero por partes, primero le he pedido la cabecera y la he revisado pidiendo ajustes sobre su base.
 - Diseño del carrousel de imágenes. 
 - Estructura principal con el carrousel y las cards a un lado.
+- Generación del pie de página.
 
 ## Autopsia
   -Tras ver el primer diseño de la cabecera le he dicho que no me gusta y le he especificado más lo que quiero, ajustando los colores de fondo y texto.
