@@ -8,7 +8,7 @@
   --color-bwt: #ff7fbf;
   --color-bwt-oscuro: #d0558f;
   --color-celeste: #12a6da;
-  --color-celeste-oscuro: #087aaf;
+  --color-celeste-oscuro: #055a80;
   --color-grafito: #16181d;
   --color-plata: #d4d8df;
 
@@ -20,6 +20,7 @@
   /* Forma y espaciado */
   --radius-pieza: 0.25rem;
   --spacing-cabecera: 5rem;
+  --spacing-nav: 4rem;
 
   /* Animaciones de entrada (bonus). --retraso y --inicio-barrido se fijan en cada elemento. */
   --animate-entrada: entrada 0.6s ease-out var(--retraso, 0s) both;
@@ -65,6 +66,7 @@
     --sobre-superficie: var(--color-white);
     --acento: var(--color-bwt);
     --sobre-acento: var(--color-grafito);
+    color-scheme: light;
   }
 
   .dark {
@@ -73,6 +75,7 @@
     --superficie: var(--color-alpine-oscuro);
     --sobre-superficie: var(--color-plata);
     --acento: var(--color-bwt-oscuro);
+    color-scheme: dark;
   }
 
   body {

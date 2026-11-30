@@ -1,8 +1,4 @@
-export const enlaces = [
-  { href: '#datos-principales', texto: 'Datos' },
-  { href: '#llantas', texto: 'Llantas' },
-  { href: '#escape', texto: 'Escape' },
-  { href: '#interior', texto: 'Interior' },
-  { href: '#asientos', texto: 'Asientos' },
-  { href: '#volante', texto: 'Volante' },
-]
+import { detalles } from './detalles'
+
+// Los enlaces salen de los propios apartados de detalle, así nunca apuntan a un id que no existe.
+export const enlaces = detalles.map((detalle) => ({ href: `#${detalle.id}`, texto: detalle.corto }))

@@ -1,8 +1,10 @@
+import { ficha } from '../datos/ficha'
+
 const datos = [
-  { etiqueta: 'Potencia', valor: '300 CV' },
-  { etiqueta: 'Motor', valor: '1.8 turbo' },
-  { etiqueta: '0-100 km/h', valor: '4,2 s' },
-  { etiqueta: 'Peso', valor: '1.180 kg' },
+  { etiqueta: 'Potencia', valor: ficha.potencia },
+  { etiqueta: 'Motor', valor: ficha.motor },
+  { etiqueta: '0-100 km/h', valor: ficha.aceleracion },
+  { etiqueta: 'Peso', valor: ficha.peso },
 ]
 
 type Props = { className?: string }
@@ -10,7 +12,6 @@ type Props = { className?: string }
 export default function DatosPrincipales({ className = '' }: Props) {
   return (
     <article
-      id="datos-principales"
       className={`tarjeta-lateral flex flex-col justify-center p-3 ${className}`}
     >
       <h2 className="text-sm font-bold tracking-wide uppercase">Datos principales</h2>

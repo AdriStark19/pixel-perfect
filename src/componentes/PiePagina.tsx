@@ -3,7 +3,7 @@ import { correo } from '../datos/contacto'
 
 export default function PiePagina() {
   return (
-    <footer id="contacto" className="border-t-2 border-acento bg-superficie text-sobre-superficie">
+    <footer className="border-t-2 border-acento bg-superficie text-sobre-superficie">
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:grid-cols-2 md:grid-cols-3 md:px-8 xl:flex xl:items-center xl:justify-between xl:py-3">
         <div>
           <p className="font-marca text-lg tracking-marca uppercase">A110 GTS</p>

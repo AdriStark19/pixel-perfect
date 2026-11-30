@@ -12,7 +12,7 @@ export default function Carrusel({ fotos, pie }: Props) {
   const siguiente = () => setActual((i) => (i + 1) % total)
 
   return (
-    <div aria-roledescription="carrusel" aria-label="Fotos del Alpine A110 GTS" className="flex w-full flex-col xl:min-h-0 xl:flex-1">
+    <div role="region" aria-roledescription="carrusel" aria-label="Fotos del Alpine A110 GTS" className="flex w-full flex-col xl:min-h-0 xl:flex-1">
       <div className="overflow-hidden rounded-pieza shadow-lg shadow-alpine/30 xl:min-h-0 xl:flex-1">
         {/* Al cargar, barrido de la última foto a la primera (va aparte del translateX del carrusel) */}
         <div
@@ -35,6 +35,7 @@ export default function Carrusel({ fotos, pie }: Props) {
                 <img
                   src={foto.src}
                   alt={foto.alt}
+                  fetchPriority={i === 0 ? 'high' : undefined}
                   className="aspect-[5/2] w-full object-cover xl:aspect-auto xl:h-full"
                 />
               </div>
@@ -65,7 +66,7 @@ export default function Carrusel({ fotos, pie }: Props) {
                 type="button"
                 onClick={() => setActual(i)}
                 aria-label={`Ir a la foto ${i + 1}`}
-                aria-current={i === actual}
+                aria-current={i === actual ? 'true' : undefined}
                 className="py-2"
               >
                 <span
