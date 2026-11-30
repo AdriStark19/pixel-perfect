@@ -21,7 +21,7 @@ Comprobado con la fórmula de contraste de WCAG 2.1 (mínimo 4,5:1 en texto norm
 |---|---|---|
 | Texto sobre navbar, cards y footer | blanco / alpine · 7,41 | plata / alpine-oscuro · 9,29 |
 | Texto secundario (85 %) | blanco 85 % / alpine · 5,83 | plata 85 % / alpine-oscuro · 7,13 |
-| Título y logo sobre la tarjeta (texto grande) | alpine / bwt · 3,19 | alpine-oscuro / bwt-oscuro · 3,40 |
+| Título y logo sobre la tarjeta | alpine-oscuro / bwt · 5,72 | alpine-noche / bwt-oscuro · 4,71 |
 | Bordes de botones y cards | bwt / alpine · 3,19 | bwt-oscuro / alpine-oscuro · 3,40 |
 | Título «Al detalle» (texto grande) | grafito / celeste · 6,34 | plata / celeste-oscuro · 5,28 |
 | Frase y botón «Reserva una prueba» de la navbar (texto pequeño) | grafito / bwt · 7,64 | grafito / bwt-oscuro · 4,55 |
@@ -47,3 +47,4 @@ Comprobado con la fórmula de contraste de WCAG 2.1 (mínimo 4,5:1 en texto norm
 - Layout principal reformado porque generaba algo de scroll y generaba un espacio de color secundario muy grande. Le he pedido que lo repita con instrucciones cada vez más detalladas hasta que he conseguido lo que quería.
 - Añadir una animación del carrusel a la animación de aparición de cards y carrusel que la IA propuso en un primer momento con objetivo de dar un visionado rápido del contenido al usuario.
 - He rechazado la duración de barrido de la IA por ser demasiado rápida.
+- Rechazado el diseño intermedio del apartado de detalle porque se cortaban las imágenes: ahora la foto va arriba y los datos debajo hasta 1280px, y solo a partir de ahí se ponen lado a lado.

@@ -5,7 +5,7 @@ export const ficha = {
   regimenPotencia: '6.300 rpm',
   par: '340 Nm',
   aceleracion: '4,2 s',
-  cambio: 'Doble embrague, 7 marchas',
+  marchas: '7 marchas',
   peso: '1.180 kg',
   reparto: '44 / 56 %',
 }

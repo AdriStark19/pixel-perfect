@@ -28,10 +28,10 @@ export const detalles: Detalle[] = [
     texto:
       `Un ${ficha.motor} de ${ficha.potencia} en posición central trasera, sobre un chasis y una carrocería de aluminio. Con un reparto de pesos de ${ficha.reparto} y cambio de doble embrague de 7 marchas, pasa de 0 a 100 km/h en ${ficha.aceleracion}.`,
     datos: [
-      { etiqueta: 'Potencia', valor: `${ficha.potencia} a ${ficha.regimenPotencia}` },
+      { etiqueta: `Potencia a ${ficha.regimenPotencia}`, valor: ficha.potencia },
       { etiqueta: 'Par', valor: ficha.par },
       { etiqueta: '0-100 km/h', valor: ficha.aceleracion },
-      { etiqueta: 'Cambio', valor: ficha.cambio },
+      { etiqueta: 'Cambio doble embrague', valor: ficha.marchas },
       { etiqueta: 'Peso', valor: ficha.peso },
       { etiqueta: 'Reparto de pesos', valor: ficha.reparto },
     ],

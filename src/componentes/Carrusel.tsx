@@ -13,7 +13,7 @@ export default function Carrusel({ fotos, pie }: Props) {
 
   return (
     <div role="region" aria-roledescription="carrusel" aria-label="Fotos del Alpine A110 GTS" className="flex w-full flex-col xl:min-h-0 xl:flex-1">
-      <div className="overflow-hidden rounded-pieza shadow-lg shadow-alpine/30 xl:min-h-0 xl:flex-1">
+      <div className="overflow-hidden rounded-pieza shadow-lg shadow-sombra/30 xl:min-h-0 xl:flex-1">
         {/* Al cargar, barrido de la última foto a la primera (va aparte del translateX del carrusel) */}
         <div
           className="motion-safe:animate-barrido xl:h-full"
@@ -36,7 +36,7 @@ export default function Carrusel({ fotos, pie }: Props) {
                   src={foto.src}
                   alt={foto.alt}
                   fetchPriority={i === 0 ? 'high' : undefined}
-                  className="aspect-[5/2] w-full object-cover xl:aspect-auto xl:h-full"
+                  className="aspect-video w-full object-cover md:aspect-[5/2] xl:aspect-auto xl:h-full"
                 />
               </div>
             ))}

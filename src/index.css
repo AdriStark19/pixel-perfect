@@ -5,6 +5,7 @@
 @theme {
   --color-alpine: #0055a4;
   --color-alpine-oscuro: #00305d;
+  --color-alpine-noche: #001430;
   --color-bwt: #ff7fbf;
   --color-bwt-oscuro: #d0558f;
   --color-celeste: #12a6da;
@@ -19,8 +20,11 @@
 
   /* Forma y espaciado */
   --radius-pieza: 0.25rem;
-  --spacing-cabecera: 5rem;
   --spacing-nav: 4rem;
+  --spacing-hero-min: 34rem;
+  --spacing-hero-max: 56rem;
+  --container-tarjeta: 56rem;
+  --container-lateral: 30rem;
 
   /* Animaciones de entrada (bonus). --retraso y --inicio-barrido se fijan en cada elemento. */
   --animate-entrada: entrada 0.6s ease-out var(--retraso, 0s) both;
@@ -56,6 +60,9 @@
   --color-sobre-superficie: var(--sobre-superficie);
   --color-acento: var(--acento);
   --color-sobre-acento: var(--sobre-acento);
+  --color-separador: var(--separador);
+  --color-titulo-tarjeta: var(--titulo-tarjeta);
+  --color-sombra: var(--sombra);
 }
 
 @layer base {
@@ -66,6 +73,9 @@
     --sobre-superficie: var(--color-white);
     --acento: var(--color-bwt);
     --sobre-acento: var(--color-grafito);
+    --separador: rgb(255 255 255 / 0.15);
+    --sombra: var(--color-alpine);
+    --titulo-tarjeta: var(--color-alpine-oscuro);
     color-scheme: light;
   }
 
@@ -75,6 +85,7 @@
     --superficie: var(--color-alpine-oscuro);
     --sobre-superficie: var(--color-plata);
     --acento: var(--color-bwt-oscuro);
+    --titulo-tarjeta: var(--color-alpine-noche);
     color-scheme: dark;
   }
 
@@ -89,11 +100,11 @@
 }
 
 @utility boton-solido {
-  @apply grid size-10 place-items-center rounded-pieza bg-superficie text-sobre-superficie shadow-sm shadow-alpine/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-alpine/50;
+  @apply grid size-10 place-items-center rounded-pieza bg-superficie text-sobre-superficie shadow-sm shadow-sombra/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-sombra/50;
 }
 
 @utility boton-cta {
-  @apply inline-flex items-center rounded-pieza bg-superficie px-4 py-2 text-sm font-semibold tracking-wide text-sobre-superficie shadow-sm shadow-alpine/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-alpine/50;
+  @apply inline-flex items-center rounded-pieza bg-superficie px-4 py-2 text-sm font-semibold tracking-wide text-sobre-superficie shadow-sm shadow-sombra/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-sombra/50;
 }
 
 @utility boton-cta-rosa {
@@ -101,5 +112,6 @@
 }
 
 @utility tarjeta-lateral {
-  @apply scroll-mt-cabecera overflow-hidden rounded-pieza border-2 border-acento bg-superficie text-sobre-superficie shadow-md shadow-alpine/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-acento/60 target:shadow-xl target:shadow-acento/70;
+  scroll-margin-top: calc(var(--spacing-nav) + --spacing(4));
+  @apply overflow-hidden rounded-pieza border-2 border-acento bg-superficie text-sobre-superficie shadow-md shadow-sombra/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-acento/60 target:shadow-xl target:shadow-acento/70;
 }

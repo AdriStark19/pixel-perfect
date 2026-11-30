@@ -1,33 +1,19 @@
-import { enlaces } from '../datos/enlaces'
 import { correo } from '../datos/contacto'
 
 export default function PiePagina() {
   return (
     <footer className="border-t-2 border-acento bg-superficie text-sobre-superficie">
-      <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:grid-cols-2 md:grid-cols-3 md:px-8 xl:flex xl:items-center xl:justify-between xl:py-3">
+      <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:grid-cols-2 md:px-8">
         <div>
           <p className="font-marca text-lg tracking-marca uppercase">A110 GTS</p>
-          <p className="mt-2 max-w-xs text-sm text-sobre-superficie/85 xl:hidden">
+          <p className="mt-2 max-w-xs text-sm text-sobre-superficie/85">
             Ligero, compacto y de motor central. Un deportivo pensado para disfrutar de cada curva.
           </p>
         </div>
 
-        <nav aria-label="Pie de página" className="xl:hidden">
-          <h2 className="text-sm font-bold tracking-wide uppercase">Navegación</h2>
-          <ul className="mt-3 flex flex-col gap-2">
-            {enlaces.map((enlace) => (
-              <li key={enlace.href}>
-                <a href={enlace.href} className="text-sm text-sobre-superficie/85 underline-offset-4 hover:text-sobre-superficie hover:underline">
-                  {enlace.texto}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
-
         <div>
-          <h2 className="text-sm font-bold tracking-wide uppercase xl:sr-only">Contacto</h2>
-          <address className="mt-3 flex flex-col gap-2 text-sm text-sobre-superficie/85 not-italic xl:mt-0 xl:flex-row xl:gap-6">
+          <h2 className="text-sm font-bold tracking-wide uppercase">Contacto</h2>
+          <address className="mt-3 flex flex-col gap-2 text-sm text-sobre-superficie/85 not-italic">
             <span>Calle Ejemplo 110, 28000 Madrid</span>
             <a href="tel:+34900000000" className="hover:text-sobre-superficie">+34 900 000 000</a>
             <a href={`mailto:${correo}`} className="hover:text-sobre-superficie">{correo}</a>
@@ -36,8 +22,8 @@ export default function PiePagina() {
         </div>
       </div>
 
-      <div className="border-t border-white/15">
-        <div className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-4 text-xs text-sobre-superficie/85 sm:flex-row xl:py-2 sm:justify-between md:px-8">
+      <div className="border-t border-separador">
+        <div className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-4 text-xs text-sobre-superficie/85 sm:flex-row sm:justify-between md:px-8">
           <p>© 2026 Adrián Lapuente · Proyecto académico U-tad</p>
           <p>Página no oficial, sin relación con Alpine ni BWT. Fotos y logotipo propiedad de Alpine.</p>
         </div>
