@@ -46,29 +46,57 @@
   }
 }
 
-/* Patrones repetidos de la interfaz, con sus variantes hover, target y dark */
-@utility boton-contorno {
-  @apply rounded-pieza border-2 border-bwt text-white shadow-sm shadow-bwt/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-bwt/60 dark:border-bwt-oscuro dark:text-plata dark:shadow-bwt-oscuro/30 dark:hover:shadow-bwt-oscuro/60;
-}
-
-@utility boton-solido {
-  @apply grid size-10 place-items-center rounded-pieza bg-alpine text-white shadow-sm shadow-alpine/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-alpine/50 dark:bg-alpine-oscuro dark:text-plata;
-}
-
-@utility boton-cta {
-  @apply inline-flex items-center rounded-pieza bg-alpine px-4 py-2 text-sm font-semibold tracking-wide text-white shadow-sm shadow-alpine/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-alpine/50 dark:bg-alpine-oscuro dark:text-plata;
-}
-
-@utility boton-cta-rosa {
-  @apply inline-flex items-center rounded-pieza bg-bwt px-4 py-1.5 text-sm font-semibold tracking-wide text-grafito shadow-sm shadow-bwt/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-bwt/60 dark:bg-bwt-oscuro dark:shadow-bwt-oscuro/30 dark:hover:shadow-bwt-oscuro/60;
-}
-
-@utility tarjeta-lateral {
-  @apply scroll-mt-cabecera overflow-hidden rounded-pieza border-2 border-bwt bg-alpine text-white shadow-md shadow-alpine/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-bwt/60 target:shadow-xl target:shadow-bwt/70 dark:border-bwt-oscuro dark:bg-alpine-oscuro dark:text-plata dark:hover:shadow-bwt-oscuro/60 dark:target:shadow-bwt-oscuro/70;
+/* Tokens semánticos: apuntan a la paleta y cambian solos con el tema (.dark),
+   así los componentes usan un único nombre y no repiten dark: en cada clase. */
+@theme inline {
+  --color-fondo: var(--fondo);
+  --color-texto: var(--texto);
+  --color-superficie: var(--superficie);
+  --color-sobre-superficie: var(--sobre-superficie);
+  --color-acento: var(--acento);
+  --color-sobre-acento: var(--sobre-acento);
 }
 
 @layer base {
-  body {
-    @apply bg-celeste text-grafito dark:bg-celeste-oscuro dark:text-plata;
+  :root {
+    --fondo: var(--color-celeste);
+    --texto: var(--color-grafito);
+    --superficie: var(--color-alpine);
+    --sobre-superficie: var(--color-white);
+    --acento: var(--color-bwt);
+    --sobre-acento: var(--color-grafito);
   }
+
+  .dark {
+    --fondo: var(--color-celeste-oscuro);
+    --texto: var(--color-plata);
+    --superficie: var(--color-alpine-oscuro);
+    --sobre-superficie: var(--color-plata);
+    --acento: var(--color-bwt-oscuro);
+  }
+
+  body {
+    @apply bg-fondo text-texto;
+  }
+}
+
+/* Patrones repetidos de la interfaz, con sus estados hover y target */
+@utility boton-contorno {
+  @apply rounded-pieza border-2 border-acento text-sobre-superficie shadow-sm shadow-acento/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-acento/60;
+}
+
+@utility boton-solido {
+  @apply grid size-10 place-items-center rounded-pieza bg-superficie text-sobre-superficie shadow-sm shadow-alpine/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-alpine/50;
+}
+
+@utility boton-cta {
+  @apply inline-flex items-center rounded-pieza bg-superficie px-4 py-2 text-sm font-semibold tracking-wide text-sobre-superficie shadow-sm shadow-alpine/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-alpine/50;
+}
+
+@utility boton-cta-rosa {
+  @apply inline-flex items-center rounded-pieza bg-acento px-4 py-1.5 text-sm font-semibold tracking-wide text-sobre-acento shadow-sm shadow-acento/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-acento/60;
+}
+
+@utility tarjeta-lateral {
+  @apply scroll-mt-cabecera overflow-hidden rounded-pieza border-2 border-acento bg-superficie text-sobre-superficie shadow-md shadow-alpine/30 transition-shadow duration-200 hover:shadow-lg hover:shadow-acento/60 target:shadow-xl target:shadow-acento/70;
 }

@@ -18,7 +18,7 @@ export default function DatosPrincipales({ className = '' }: Props) {
       <dl className="mt-1 grid grid-cols-2 gap-x-4 gap-y-1">
         {datos.map((dato) => (
           <div key={dato.etiqueta}>
-            <dt className="text-xs text-white/85 dark:text-plata/85">{dato.etiqueta}</dt>
+            <dt className="text-xs text-sobre-superficie/85">{dato.etiqueta}</dt>
             <dd className="text-base font-bold">{dato.valor}</dd>
           </div>
         ))}

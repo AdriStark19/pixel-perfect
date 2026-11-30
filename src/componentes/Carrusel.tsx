@@ -70,7 +70,7 @@ export default function Carrusel({ fotos, pie }: Props) {
               >
                 <span
                   className={`block h-1.5 rounded-xs transition-all duration-300 ${
-                    i === actual ? 'w-10 bg-alpine dark:bg-alpine-oscuro' : 'w-6 bg-alpine/35 dark:bg-alpine-oscuro/35'
+                    i === actual ? 'w-10 bg-superficie' : 'w-6 bg-superficie/35'
                   }`}
                 />
               </button>

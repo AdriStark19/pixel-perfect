@@ -7,7 +7,7 @@ export default function Cabecera() {
   const [abierto, setAbierto] = useState(false)
 
   return (
-    <header className="sticky top-0 z-50 border-b border-white/15 bg-alpine dark:bg-alpine-oscuro">
+    <header className="sticky top-0 z-50 border-b border-white/15 bg-superficie">
       <nav
         aria-label="Principal"
         className="relative mx-auto flex max-w-6xl items-center justify-between px-4 py-3 md:px-8"
@@ -22,7 +22,7 @@ export default function Cabecera() {
         <div className="flex items-center gap-3">
           <button
             type="button"
-            className="rounded-md p-2 text-white lg:hidden dark:text-plata"
+            className="rounded-md p-2 text-sobre-superficie lg:hidden"
             aria-expanded={abierto}
             aria-controls="menu-principal"
             aria-label={abierto ? 'Cerrar menú' : 'Abrir menú'}
@@ -47,7 +47,7 @@ export default function Cabecera() {
 
           <ul
             id="menu-principal"
-            className={`${abierto ? 'flex' : 'hidden'} absolute inset-x-0 top-full flex-col gap-2 border-b border-white/15 bg-alpine px-4 pb-4 dark:bg-alpine-oscuro lg:static lg:flex lg:flex-row lg:gap-3 lg:border-0 lg:p-0`}
+            className={`${abierto ? 'flex' : 'hidden'} absolute inset-x-0 top-full flex-col gap-2 border-b border-white/15 bg-superficie px-4 pb-4 lg:static lg:flex lg:flex-row lg:gap-3 lg:border-0 lg:p-0`}
           >
             {enlaces.map((enlace) => (
               <li key={enlace.href}>
